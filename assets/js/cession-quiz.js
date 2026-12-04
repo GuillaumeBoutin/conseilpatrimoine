@@ -92,7 +92,7 @@
       pistes.push({
         t: 'Apport-cession : report d’imposition (article 150-0 B ter du CGI)',
         p: 'Apporter vos titres à une holding que vous contrôlez avant de les céder permet de reporter l’imposition de la plus-value, à condition de réinvestir une partie du prix dans certains emplois.',
-        v: 'Pour les cessions depuis le 21 février 2026 : réinvestissement d’au moins 70 % du produit dans les 3 ans, conservation 5 ans. Les emplois éligibles sont limités (activité opérationnelle, acquisition de contrôle, souscription au capital, certains fonds de capital investissement) ; un placement financier classique n’en fait en principe pas partie. Le report n’est pas une exonération. Cette structuration se prépare en amont avec votre avocat et votre expert-comptable.'
+        v: 'Pour les cessions depuis le 21 février 2026 : réinvestissement d’au moins 70 % du produit dans les 3 ans, conservation 5 ans. Les emplois éligibles sont limités (activité opérationnelle, acquisition de contrôle, souscription au capital, certains fonds de capital investissement) ; un placement financier classique n’en fait en principe pas partie. Le report n’est pas une exonération : la plus-value en report est imposée aux taux de l’année de l’apport, et l’abattement de 500 000 € pour départ à la retraite ne s’applique pas à cette plus-value. Cette structuration se prépare en amont avec votre avocat et votre expert-comptable.'
       });
     }
     if (a.q2 === 'direct' && late && oper) {
