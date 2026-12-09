@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulateur épargne : combien aurez-vous dans 10, 20, 30 ans ?</title>
+<meta name="description" content="Estimez le capital constitué par une épargne mensuelle (PER, assurance-vie, autre placement) selon la durée et le rendement supposé. Simulateur gratuit et indicatif.">
+<link rel="canonical" href="https://le-conseilpatrimoine.fr/simulateurs/epargne/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="L&amp;E Conseil Finance Patrimoine">
+<meta property="og:title" content="Simulateur épargne : combien aurez-vous dans 10, 20, 30 ans ?">
+<meta property="og:description" content="Estimez le capital constitué par une épargne mensuelle (PER, assurance-vie, autre placement) selon la durée et le rendement supposé. Simulateur gratuit et indicatif.">
+<meta property="og:url" content="https://le-conseilpatrimoine.fr/simulateurs/epargne/">
+<meta property="og:image" content="https://le-conseilpatrimoine.fr/assets/img/cabinet-bureau-interieur.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Simulateur épargne : combien aurez-vous dans 10, 20, 30 ans ?">
+<meta name="twitter:description" content="Estimez le capital constitué par une épargne mensuelle (PER, assurance-vie, autre placement) selon la durée et le rendement supposé. Simulateur gratuit et indicatif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20">
+<link rel="stylesheet" href="../../assets/css/simulateurs.css?v=3">
+<link rel="icon" href="../../assets/img/favicon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Quel capital pour votre épargne mensuelle ?",
+  "url": "https://le-conseilpatrimoine.fr/simulateurs/epargne/",
+  "description": "Estimez le capital constitué par une épargne mensuelle (PER, assurance-vie, autre placement) selon la durée et le rendement supposé. Simulateur gratuit et indicatif.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "isAccessibleForFree": true,
+  "inLanguage": "fr",
+  "provider": {
+    "@type": "Organization",
+    "name": "L&E Conseil Finance Patrimoine",
+    "url": "https://le-conseilpatrimoine.fr/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "@id": "https://le-conseilpatrimoine.fr/#organization",
+  "name": "L&E Conseil Finance et Patrimoine",
+  "description": "Cabinet indépendant de Conseil en Gestion de Patrimoine et Investissements Financiers, avec des bureaux à Olivet et à Orléans.",
+  "url": "https://le-conseilpatrimoine.fr/",
+  "logo": "https://le-conseilpatrimoine.fr/assets/img/logo.png",
+  "image": "https://le-conseilpatrimoine.fr/assets/img/cabinet-bureau-interieur.jpg",
+  "telephone": "+33218889327",
+  "email": "contact@le-conseilpatrimoine.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "577 Rue Marcel Belot",
+    "addressLocality": "Olivet",
+    "postalCode": "45160",
+    "addressCountry": "FR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 47.8624177, "longitude": 1.9003163 },
+  "department": {
+    "@type": "FinancialService",
+    "name": "L&E Conseil Finance et Patrimoine — Bureau d'Orléans",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5 Rue de la Lionne",
+      "addressLocality": "Orléans",
+      "postalCode": "45000",
+      "addressCountry": "FR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 47.9040917, "longitude": 1.9020593 }
+  },
+  "areaServed": ["Orléans", "Olivet", "Région Centre-Val de Loire", "Île-de-France"],
+  "sameAs": ["https://www.linkedin.com/in/conseilpatrimoine/", "https://www.google.com/maps?cid=12234639550200838304"],
+  "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "19:00" },
+  "founder": {
+    "@type": "Person",
+    "name": "Guillaume Boutin",
+    "jobTitle": "Associé fondateur",
+    "url": "https://le-conseilpatrimoine.fr/cabinet/#guillaume-boutin",
+    "image": "https://le-conseilpatrimoine.fr/assets/img/equipe/guillaume-boutin-new.jpg",
+    "sameAs": ["https://www.linkedin.com/in/conseilpatrimoine/"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "HEC Paris" }
+  },
+  "employee": {
+    "@type": "Person",
+    "name": "Laure Imbert",
+    "jobTitle": "Responsable juridique et conformité",
+    "url": "https://le-conseilpatrimoine.fr/cabinet/#laure-imbert",
+    "image": "https://le-conseilpatrimoine.fr/assets/img/equipe/laure-imbert-new.jpg",
+    "sameAs": ["https://www.linkedin.com/in/laure-imbert-7368b7270/"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Université d'Orléans" }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "33",
+    "bestRating": "5"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+      "author": { "@type": "Person", "name": "Béatrice R." },
+      "reviewBody": "Très grand professionnalisme, parfaite maîtrise technique et grandes qualités humaines. Confiance totale."
+    },
+    {
+      "@type": "Review",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+      "author": { "@type": "Person", "name": "David S." },
+      "reviewBody": "Merci ! Un conseiller vraiment à mon écoute et une solution qui me correspond et qui me permet d'optimiser ma défiscalisation !"
+    },
+    {
+      "@type": "Review",
+      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+      "author": { "@type": "Person", "name": "Nicolas M." },
+      "reviewBody": "Nous remercions M. Boutin pour son écoute, la qualité de ses conseils vis-à-vis de notre projet et la disponibilité dans les échanges."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://le-conseilpatrimoine.fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nos simulateurs",
+      "item": "https://le-conseilpatrimoine.fr/simulateurs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Épargne",
+      "item": "https://le-conseilpatrimoine.fr/simulateurs/epargne/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="../../"><img src="../../assets/img/logo.png" alt="L&amp;E Conseil Finance Patrimoine" width="641" height="200"></a>
+    <nav class="main-nav">
+      <a href="../../">Accueil</a>
+      <a href="../../cabinet/">Le cabinet</a>
+      <a href="../../guides/">Nos conseils</a>
+      <a href="../../simulateurs/" class="active">Nos simulateurs</a>
+      <a href="https://www.moneypitch.fr/" target="_blank" rel="noopener">Espace Client</a>
+      <a href="../../contact/" class="btn btn-primary">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<div class="audience-tabs">
+  <div class="container">
+    <a href="../../vos-objectifs/">Investisseurs privés</a>
+    <a href="../../professionnels-dirigeants/" >Entrepreneurs et dirigeants</a>
+    <a href="../../entreprises/">Entreprises</a>
+      <a href="../../professions-liberales/">Professions libérales</a>
+  </div>
+</div>
+
+<section class="article-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="../../">Accueil</a> - <a href="../">Nos simulateurs</a> - Épargne</div>
+    <span class="guide-tag">Simulateur</span>
+    <h1>Quel capital pour votre épargne mensuelle ?</h1>
+    <p class="article-meta">Estimation indicative · Rendements non garantis · Gratuit, sans inscription</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="sim-intro">Estimez en 1 minute le capital que peut constituer une épargne régulière, selon la durée et le rendement que vous supposez : PER, assurance-vie ou autre placement. Gratuit, sans inscription.</p>
+    <div class="sim">
+      <div class="carte">
+      <div class="grille">
+        <div>
+          <label class="champ" for="e-type">Type de placement</label>
+          <select id="e-type">
+            <option value="av" selected>Assurance-vie</option>
+            <option value="per">PER (Plan d'épargne retraite)</option>
+            <option value="autre">Autre placement</option>
+          </select>
+        </div>
+        <div>
+          <label class="champ" for="e-duree">Durée de l'épargne</label>
+          <div class="euro ans"><input type="number" id="e-duree" min="1" max="50" step="1" value="20" inputmode="numeric"></div>
+        </div>
+        <div>
+          <label class="champ" for="e-capital">Capital de départ</label>
+          <div class="euro"><input type="number" id="e-capital" min="0" step="500" value="5000" inputmode="numeric"></div>
+        </div>
+        <div>
+          <label class="champ" for="e-versement">Versement mensuel</label>
+          <div class="euro mois"><input type="number" id="e-versement" min="0" step="10" value="300" inputmode="numeric"></div>
+        </div>
+        <div class="plein">
+          <label class="champ">Rendement annuel supposé selon trois scénarios (modifiable)</label>
+          <div class="trois">
+            <div><label class="champ" for="e-r1" style="font-weight:400">Prudent</label><div class="euro pct"><input type="number" id="e-r1" min="0" max="15" step="0.1" value="2" inputmode="decimal"></div></div>
+            <div><label class="champ" for="e-r2" style="font-weight:400">Intermédiaire</label><div class="euro pct"><input type="number" id="e-r2" min="0" max="15" step="0.1" value="4" inputmode="decimal"></div></div>
+            <div><label class="champ" for="e-r3" style="font-weight:400">Dynamique</label><div class="euro pct"><input type="number" id="e-r3" min="0" max="15" step="0.1" value="6" inputmode="decimal"></div></div>
+          </div>
+          <div class="aide">Rendements nets de frais de gestion, avant fiscalité. Ce sont des hypothèses : ils ne sont pas garantis.</div>
+        </div>
+        <div>
+          <label class="champ" for="e-inflation">Inflation supposée</label>
+          <div class="euro pct"><input type="number" id="e-inflation" min="0" max="10" step="0.1" value="2" inputmode="decimal"></div>
+          <div class="aide">Sert à exprimer le capital en euros d'aujourd'hui.</div>
+        </div>
+        <div class="plein">
+          <label class="champ" for="e-retrait">Retrait annuel envisagé sur le capital (pour illustrer un revenu)</label>
+          <div class="euro pct"><input type="number" id="e-retrait" min="0" max="10" step="0.1" value="3" inputmode="decimal"></div>
+        </div>
+      </div>
+    </div>
+      <div class="avert-court"><strong>Projection indicative et non contractuelle</strong>, à rendements constants supposés. Les rendements ne sont pas garantis et les performances passées ne préjugent pas des performances futures. Voir l'avertissement complet en bas de page.</div>
+      <div class="resultats" id="resultats" aria-live="polite"></div>
+    </div>
+    <section class="sim-cta" id="contact">
+    <h2>Votre projet d'épargne mérite une étude personnalisée</h2>
+    <p>PER, assurance-vie, allocation, fiscalité… Laissez-nous vos coordonnées pour qu'un conseiller revienne avec vous sur votre simulation, ou réservez directement 30 minutes d'échange : offert et sans engagement.</p>
+    <form id="form-lead" novalidate>
+      <input type="checkbox" id="l-botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <div class="grille">
+        <div><label class="champ" for="l-prenom">Prénom</label><input type="text" id="l-prenom" autocomplete="given-name" required></div>
+        <div><label class="champ" for="l-nom">Nom</label><input type="text" id="l-nom" autocomplete="family-name" required></div>
+        <div><label class="champ" for="l-email">E-mail</label><input type="email" id="l-email" autocomplete="email" required></div>
+        <div><label class="champ" for="l-tel">Téléphone</label><input type="tel" id="l-tel" autocomplete="tel"></div>
+        <div class="plein">
+          <label class="case"><input type="checkbox" id="l-rgpd" required><span>J'accepte que L&amp;E Conseil Finance Patrimoine utilise ces informations et ma simulation pour me recontacter. Elles ne sont jamais cédées. Voir la <a href="../../politique-de-confidentialite/" >politique de confidentialité</a>.</span></label>
+        </div>
+      </div>
+      <div class="sbtns">
+        <button type="submit" class="sbtn sbtn-or">Discuter de ma simulation</button>
+        <a class="sbtn sbtn-blanc" id="lien-rdv" href="#" target="_blank" rel="noopener">Prendre rendez-vous</a>
+      </div>
+      <div id="l-message"></div>
+    </form>
+    <p class="sim-rgpd"><strong>Protection de vos données.</strong> Responsable du traitement : L&amp;E Conseil Finance et Patrimoine (RCS Orléans 829 822 388), 577 rue Marcel Belot, 45160 Olivet. Finalité : répondre à votre demande et vous recontacter. Base légale : votre consentement. Durée de conservation : 3 ans à compter du dernier contact. Vos données ne sont jamais vendues ; elles peuvent être transmises à L&amp;E Associés (courtage en assurance) et à nos prestataires techniques. Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité, ainsi que du droit de saisir la CNIL : contact@le-conseilpatrimoine.fr. Voir la <a href="../../politique-de-confidentialite/">politique de confidentialité</a>.</p>
+  </section>
+    <div class="sim-disclaimer">
+      <p><strong>Avertissement.</strong> Cette simulation est fournie à titre purement indicatif et pédagogique. Elle ne constitue ni un conseil en investissement, ni un conseil fiscal, juridique ou financier, ni une offre ou une recommandation de souscrire un produit, et n'engage pas L&amp;E Conseil Finance Patrimoine.</p>
+      <p><strong>Hypothèses et limites.</strong> Le calcul applique trois rendements annuels constants, modifiables par vous (par défaut 2 %, 4 % et 6 %), à un capital de départ et à des versements effectués en fin de chaque mois. Il ne reflète pas les variations réelles des marchés : le rendement effectif peut être très différent, inférieur ou négatif, et rien ne garantit qu'il atteindra l'un de ceux que vous avez saisis. Sur les supports en unités de compte, le capital n'est pas garanti et peut fluctuer à la baisse comme à la hausse. Les performances passées ne préjugent pas des performances futures. Les rendements saisis sont supposés nets de frais de gestion, de frais du contrat et des supports ; les frais d'entrée ou de versement éventuels ne sont pas pris en compte. Le résultat est présenté avant impôt sur le revenu, prélèvements sociaux et fiscalité de sortie, qui dépendent de votre situation, du type de placement et de la durée de détention. Pour un PER, les sommes sont en principe bloquées jusqu'à la retraite (sauf cas de déblocage anticipé prévus par la loi), et l'éventuelle déduction fiscale des versements n'est pas prise en compte.</p>
+      <p>Le « revenu » indiqué est une simple illustration d'un retrait annuel d'un pourcentage du capital : il ne constitue ni une rente ni un revenu garanti, et le capital peut s'épuiser ou varier. Ce résultat n'a pas de valeur contractuelle : seule une étude personnalisée permet d'adapter une stratégie d'épargne à votre situation.</p>
+      <p><strong>Qui sommes-nous.</strong> L&amp;E Conseil Finance et Patrimoine est immatriculé à l'ORIAS sous le n° 21001105 en qualité de conseiller en investissements financiers (CIF) et de courtier en assurance (COA), immatriculation vérifiable sur <a href="https://www.orias.fr/" target="_blank" rel="noopener">orias.fr</a>. Ce simulateur est un outil d'information : il ne constitue pas, à lui seul, un conseil en investissement ni la recommandation d'un produit.</p>
+      <p><strong>Vos données.</strong> Les montants saisis sont calculés dans votre navigateur et ne sont ni enregistrés ni transmis. Ils ne nous parviennent que si vous envoyez le formulaire de contact, la synthèse de votre simulation étant alors jointe à votre demande.</p>
+      <p><strong>Dernière mise à jour :</strong> 9 décembre 2026.</p>
+    </div>
+  </div>
+</section>
+<script src="../../assets/js/sim-epargne.js?v=1"></script>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>L&amp;E Conseil Finance Patrimoine</h3>
+        <p>Cabinet de Gestion Privée indépendant, spécialisé en Conseil en Gestion de Patrimoine et Investissements Financiers, avec des bureaux à Olivet et à Orléans.</p>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=577+Rue+Marcel+Belot,+45160+Olivet" target="_blank" rel="noopener">577 Rue Marcel Belot, 45160 Olivet</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=5+Rue+de+la+Lionne,+45000+Orl%C3%A9ans" target="_blank" rel="noopener">5 Rue de la Lionne, 45000 Orléans</a></li>
+          <li><a href="https://www.linkedin.com/in/conseilpatrimoine/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Secteurs</h3>
+        <ul>
+          <li>Orléans – Olivet</li>
+          <li>Région Centre</li>
+          <li>Île de France – Paris</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:0218889327">02 18 88 93 27</a></li>
+          <li><a href="mailto:contact@le-conseilpatrimoine.fr">contact@le-conseilpatrimoine.fr</a></li>
+          <li><a class="btn btn-primary" href="https://calendly.com/le_conseil_finance_patrimoine/30minutes" target="_blank" rel="noopener">Je prends rendez-vous</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> L&amp;E Conseil Finance Patrimoine — Tous droits réservés</span>
+      <span><a href="../../mentions-legales/">Mentions légales</a> · <a href="../../politique-de-confidentialite/">Politique de confidentialité</a> · <a href="#" id="cookie-settings-link">Gérer les cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../../assets/js/main.js"></script>
+<script src="../../assets/js/consent.js?v=2"></script>
+</body>
+</html>

@@ -97,3 +97,12 @@
 .sim-cta .sim-rgpd { font-size: 12.5px; color: #cfdde2; margin: 18px 0 0; }
 .sim-cta .sim-rgpd a { color: #fff; text-decoration: underline; }
 .sim-disclaimer p { margin: 0 0 10px; }
+
+.sim .euro.pct::after { content: "%"; }
+.sim .euro.ans::after { content: "ans"; }
+.sim .euro.mois::after { content: "€ / mois"; }
+.sim .euro.mois input { padding-right: 72px; }
+.sim .euro.ans input { padding-right: 44px; }
+.sim .trois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 480px) { .sim .trois { grid-template-columns: 1fr; } }
+.sim .graphique { margin-top: 20px; }
