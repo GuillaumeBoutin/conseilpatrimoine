@@ -8,7 +8,8 @@ const CONFIG = {
   emailCabinet: "contact@le-conseilpatrimoine.fr",
   // Service de formulaire (Formspree, Web3Forms, Brevo…) : coller ici l'URL d'envoi.
   // Laisser vide pour ouvrir un e-mail pré-rempli à la place.
-  urlFormulaire: ""
+  urlFormulaire: "https://api.web3forms.com/submit",
+  accessKey: "e8d773b6-6bfa-44c1-9d4f-d68a8a0506b0"
 };
 
 /* =====================================================================
@@ -245,8 +246,9 @@ $('form-lead').addEventListener('submit', async e=>{
   if(CONFIG.urlFormulaire){
     try{
       const r = await fetch(CONFIG.urlFormulaire,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify({...d, _subject:'Simulateur succession – nouvelle demande', simulation:derniereSynthese, message:corps})});
-      if(!r.ok) throw 0;
+        body:JSON.stringify({access_key:CONFIG.accessKey, subject:'Simulateur succession – nouvelle demande', from_name:'Simulateur succession et donation', name:d.prenom+' '+d.nom, email:d.email, phone:d.tel, simulation:derniereSynthese, message:corps, botcheck:$('l-botcheck').checked})});
+      const j = await r.json().catch(()=>({}));
+      if(!r.ok || j.success===false) throw 0;
       msg.innerHTML = `<div class="merci">Merci ${d.prenom}, votre demande est bien envoyée. Un conseiller vous recontacte sous 48 h. Vous pouvez aussi <a style="color:#fff;font-weight:600" href="${CONFIG.calendly}" target="_blank" rel="noopener">réserver directement un créneau</a>.</div>`;
       e.target.reset();
     }catch(_){ msg.innerHTML = `<div class="merci">L'envoi n'a pas abouti. Écrivez-nous à <a style="color:#fff" href="mailto:${CONFIG.emailCabinet}">${CONFIG.emailCabinet}</a>.</div>`; }

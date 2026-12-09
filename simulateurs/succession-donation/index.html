@@ -327,6 +327,7 @@
     <h2>Réduire ces droits, c'est possible</h2>
     <p>Donations, démembrement, assurance-vie, société civile… Recevez une première analyse de votre situation, ou échangez 30 minutes avec un conseiller, offert et sans engagement.</p>
     <form id="form-lead" novalidate>
+      <input type="checkbox" id="l-botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
       <div class="grille">
         <div><label class="champ" for="l-prenom">Prénom</label><input type="text" id="l-prenom" autocomplete="given-name" required></div>
         <div><label class="champ" for="l-nom">Nom</label><input type="text" id="l-nom" autocomplete="family-name" required></div>
@@ -354,7 +355,7 @@
     </div>
   </div>
 </section>
-<script src="../../assets/js/sim-succession.js?v=1"></script>
+<script src="../../assets/js/sim-succession.js?v=2"></script>
 
 </main>
 <footer class="site-footer">
