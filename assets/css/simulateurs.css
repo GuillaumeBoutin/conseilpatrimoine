@@ -92,3 +92,8 @@
 
 /* Page d'accueil des simulateurs */
 .sim-hub { max-width: 1000px; margin: 0 auto; }
+
+.sim .avert-court { background: #f6f1e1; border-left: 3px solid #a88918; padding: 10px 14px; border-radius: 8px; font-size: 14px; margin-top: 22px; }
+.sim-cta .sim-rgpd { font-size: 12.5px; color: #cfdde2; margin: 18px 0 0; }
+.sim-cta .sim-rgpd a { color: #fff; text-decoration: underline; }
+.sim-disclaimer p { margin: 0 0 10px; }
