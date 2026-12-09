@@ -1,0 +1,94 @@
+/* ===== Pages Simulateurs (rachat assurance-vie, succession / donation) ===== */
+.sim {
+  --bleu: #03475f; --or: #a88918; --vert: #6e8227; --gris: #cac2c2;
+  --bleu-clair: #e8f0f3; --or-clair: #f6f1e1; --texte: #1d2a30; --muted: #4d5a60;
+  --sradius: 14px;
+  max-width: 860px; margin: 0 auto; color: var(--texte);
+}
+.sim *, .sim-cta * { box-sizing: border-box; }
+.sim-intro { max-width: 860px; margin: 0 auto 22px; font-size: 1.05rem; }
+
+.sim .carte { background: #fff; border: 1px solid var(--border); border-radius: var(--sradius); box-shadow: 0 6px 24px rgba(3,71,95,.08); padding: 22px; }
+.sim .onglets { display: flex; gap: 6px; background: var(--bleu-clair); padding: 5px; border-radius: 12px; margin-bottom: 22px; }
+.sim .onglets button { flex: 1; border: 0; background: transparent; padding: 12px 10px; border-radius: 9px; font-family: var(--font-serif); font-weight: 700; font-size: 15px; color: var(--bleu); cursor: pointer; }
+.sim .onglets button[aria-selected="true"] { background: var(--bleu); color: #fff; }
+
+.sim .grille, .sim-cta .grille { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
+.sim .plein, .sim-cta .plein { grid-column: 1 / -1; }
+@media (max-width: 620px) { .sim .grille, .sim-cta .grille { grid-template-columns: 1fr; } }
+.sim label.champ, .sim-cta label.champ { display: block; font-weight: 600; font-size: 14px; color: var(--bleu); margin-bottom: 6px; }
+.sim .aide { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.sim input[type=number], .sim input[type=text], .sim input[type=email], .sim input[type=tel], .sim select,
+.sim-cta input[type=text], .sim-cta input[type=email], .sim-cta input[type=tel] {
+  width: 100%; padding: 12px; border: 1px solid var(--gris); border-radius: 10px; font-family: var(--font-sans); font-size: 16px; font-weight: 400; color: var(--texte); background: #fff;
+}
+.sim input:focus, .sim select:focus, .sim-cta input:focus { outline: 2px solid var(--or); outline-offset: 1px; border-color: var(--or); }
+.sim .euro { position: relative; }
+.sim .euro input { padding-right: 34px; }
+.sim .euro::after { content: "€"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.sim .case, .sim-cta .case { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 15px; cursor: pointer; }
+.sim .case input, .sim-cta .case input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--bleu); flex: none; }
+.sim .radios { display: flex; gap: 8px; flex-wrap: wrap; }
+.sim .radios label { flex: 1; min-width: 130px; border: 1px solid var(--gris); border-radius: 10px; padding: 10px 12px; cursor: pointer; font-weight: 400; font-size: 15px; display: flex; gap: 8px; align-items: center; }
+.sim .radios input { accent-color: var(--bleu); }
+.sim .radios label:has(input:checked) { border-color: var(--bleu); background: var(--bleu-clair); }
+.sim .bloc { border-top: 1px solid #eee; margin-top: 22px; padding-top: 18px; }
+.sim .bloc h3 { font-size: 18px; margin: 0 0 12px; color: var(--bleu); }
+.sim .cache { display: none !important; }
+
+.sim .resultats { margin-top: 26px; }
+.sim .resultats h2 { font-size: 1.6rem; margin-bottom: 14px; color: var(--bleu); }
+.sim .resultats h3 { margin: 22px 0 4px; font-size: 18px; color: var(--bleu); }
+.sim .synthese { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 620px) { .sim .synthese { grid-template-columns: 1fr; } }
+.sim .kpi { border-radius: 12px; padding: 14px 16px; background: var(--bleu-clair); }
+.sim .kpi .l { font-size: 13px; color: var(--muted); }
+.sim .kpi .v { font-family: var(--font-serif); font-weight: 700; font-size: 26px; color: var(--bleu); line-height: 1.2; }
+.sim .kpi.or { background: var(--or-clair); } .sim .kpi.or .v { color: #7d6610; }
+.sim .kpi.vert { background: #eef2e4; } .sim .kpi.vert .v { color: #56691f; }
+
+.sim table { width: 100%; border-collapse: collapse; margin-top: 18px; font-size: 15px; }
+.sim th, .sim td { text-align: right; padding: 10px 6px; white-space: nowrap; border-bottom: 1px solid #eee; font-variant-numeric: tabular-nums; }
+.sim th:first-child, .sim td:first-child { text-align: left; }
+.sim th { font-weight: 700; color: var(--bleu); font-size: 13px; text-transform: uppercase; letter-spacing: .03em; background: transparent; }
+.sim .tableau { overflow-x: auto; }
+.sim td:first-child { white-space: normal; min-width: 110px; }
+@media (max-width: 620px) { .sim table { font-size: 13.5px; } .sim th { font-size: 11.5px; } }
+
+.sim .barres { margin-top: 18px; display: grid; gap: 10px; }
+.sim .barre .nom { font-size: 14px; font-weight: 400; margin-bottom: 4px; display: flex; justify-content: space-between; }
+.sim .barre .piste { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: #f0eeee; }
+.sim .barre .net { background: var(--vert); } .sim .barre .droits { background: var(--or); }
+.sim .legende { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 8px; }
+.sim .legende i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.sim .decomp { margin-top: 18px; }
+.sim .decomp .piste { display: flex; height: 18px; border-radius: 7px; overflow: hidden; background: #f0eeee; }
+.sim .decomp .capital { background: var(--bleu); }
+.sim .decomp .net { background: var(--vert); }
+.sim .decomp .ir { background: var(--or); }
+.sim .decomp .ps { background: #d3b95a; }
+.sim .ligne-total td { font-weight: 700; color: var(--bleu); border-top: 2px solid var(--bleu); }
+
+.sim .note { font-size: 13px; color: var(--muted); margin-top: 14px; }
+.sim .piste-conseil { background: #eef2e4; border-left: 3px solid var(--vert); padding: 12px 14px; border-radius: 8px; font-size: 15px; margin-top: 12px; }
+
+.sbtn { display: inline-block; border: 0; border-radius: 10px; padding: 14px 20px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; text-align: center; line-height: 1.2; }
+.sbtn-or { background: #a88918; color: #fff; }
+.sbtn-or:hover { background: #94780f; color: #fff; }
+.sbtn-blanc { background: #fff; color: #03475f; }
+.sbtns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+
+.sim-cta { max-width: 860px; margin: 28px auto 0; background: #03475f; color: #fff; border-radius: 14px; padding: 24px 22px; }
+.sim-cta h2 { color: #fff; font-size: 1.6rem; margin: 0; }
+.sim-cta p { color: #e3ecef; margin: 8px 0 16px; }
+.sim-cta label.champ { color: #fff; }
+.sim-cta .case { color: #e3ecef; font-size: 13px; }
+.sim-cta .case a { color: #fff; text-decoration: underline; }
+.sim-cta .merci { background: rgba(255,255,255,.12); border-radius: 10px; padding: 14px; margin-top: 14px; color: #fff; }
+.sim-cta .merci a { color: #fff; font-weight: 600; }
+
+.sim-disclaimer { max-width: 860px; margin: 28px auto 0; font-size: 12.5px; color: #4d5a60; border-top: 1px solid #e6e2e2; padding-top: 16px; }
+.sim-disclaimer a { color: #03475f; }
+
+/* Page d'accueil des simulateurs */
+.sim-hub { max-width: 1000px; margin: 0 auto; }

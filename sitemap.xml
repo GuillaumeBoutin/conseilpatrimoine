@@ -17,6 +17,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://le-conseilpatrimoine.fr/simulateurs/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://le-conseilpatrimoine.fr/simulateurs/rachat-assurance-vie/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://le-conseilpatrimoine.fr/simulateurs/succession-donation/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://le-conseilpatrimoine.fr/entreprises/</loc>
     <priority>0.8</priority>
   </url>
